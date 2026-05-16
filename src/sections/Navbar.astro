@@ -62,7 +62,7 @@ const {
 ---
 
 <header class="sticky top-0 z-50 border-b border-white/10 bg-white/80 backdrop-blur-xl">
-  <div class="absolute inset-0 bg-gradient-to-r from-[#fffaf3] via-white to-[#fffaf3] opacity-90"></div>
+  <div class="absolute inset-0 bg-gradient-to-r from-brand-tint-cream via-white to-brand-tint-cream opacity-90"></div>
 
   <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
     <div class="flex h-20 items-center justify-between gap-6">
@@ -72,7 +72,7 @@ const {
         class="group relative flex shrink-0 items-center gap-3"
         aria-label={`${logo.secondary ?? ""} ${logo.primary ?? "Home"}`.trim()}
       >
-        <div class="relative flex h-14 w-14 items-center justify-center rounded-2xl border border-brand/20 bg-gradient-to-br from-brand-tint-warm to-brand-tint-cream shadow-[0_10px_30px_rgba(232,153,56,0.12)] transition-all duration-300 group-hover:scale-105 group-hover:shadow-[0_14px_35px_rgba(232,153,56,0.22)]">
+        <div class="relative flex h-14 w-14 items-center justify-center rounded-2xl border border-brand/20 bg-gradient-to-br from-brand-tint-warm to-brand-tint-cream shadow-[0_10px_30px_rgba(1,50,54,0.12)] transition-all duration-300 group-hover:scale-105 group-hover:shadow-[0_14px_35px_rgba(1,50,54,0.22)]">
           <div class="absolute inset-0 rounded-2xl bg-gradient-to-br from-brand/10 to-transparent"></div>
 
           <svg
@@ -224,7 +224,7 @@ const {
         <!-- CTA -->
         <a
           href={cta.href}
-          class="group hidden sm:inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-brand to-brand-hover px-6 py-3 text-sm font-bold text-white shadow-[0_12px_30px_rgba(232,153,56,0.35)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_16px_40px_rgba(232,153,56,0.45)]"
+          class="group hidden sm:inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-brand to-brand-hover px-6 py-3 text-sm font-bold text-white shadow-[0_12px_30px_rgba(1,50,54,0.35)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_16px_40px_rgba(1,50,54,0.45)]"
         >
           <span>{cta.label}</span>
 
@@ -325,7 +325,7 @@ const {
 
             <a
               href={cta.href}
-              class="mt-4 flex items-center justify-center rounded-2xl bg-gradient-to-r from-brand to-brand-hover px-4 py-4 text-center text-sm font-bold text-white shadow-[0_10px_30px_rgba(232,153,56,0.3)] sm:hidden"
+              class="mt-4 flex items-center justify-center rounded-2xl bg-gradient-to-r from-brand to-brand-hover px-4 py-4 text-center text-sm font-bold text-white shadow-[0_10px_30px_rgba(1,50,54,0.3)] sm:hidden"
             >
               {cta.label}
             </a>

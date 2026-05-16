@@ -1,0 +1,86 @@
+---
+/**
+ * Premium emergency contact ribbon — compact, right-aligned trapezium
+ * overlaying the hero (transparent left, teal panel on the right).
+ */
+export interface Props {
+  message?: string;
+  linkLabel?: string;
+  linkHref?: string;
+  class?: string;
+}
+
+const {
+  message = "Contact us for emergency services, available 24/7. Your well-being matters.",
+  linkLabel = "Connect Now",
+  linkHref = "/contact",
+  class: className = "",
+} = Astro.props;
+---
+
+<aside
+  class:list={["emergency-ribbon w-full", className]}
+  aria-label="Emergency services notice"
+>
+  <div class="h-px w-full bg-[#004f57]/80" aria-hidden="true"></div>
+
+  <!-- Right-aligned wrapper — panel does not span full viewport width -->
+  <div class="flex w-full justify-end ">
+    <div
+      class="emergency-ribbon__panel flex min-h-[48px] w-full max-w-[min(100%,42rem)] items-center justify-end bg-[#004f57] py-2.5 pl-6 shadow-[0_3px_18px_rgba(0,50,55,0.22)] transition-[filter,box-shadow] duration-300 ease-out hover:brightness-105 hover:shadow-[0_4px_22px_rgba(0,50,55,0.3)] sm:min-h-[52px] sm:max-w-[min(100%,38rem)] sm:py-3 sm:pl-8 sm:pr-6 lg:max-w-[min(100%,45rem)]"
+    >
+      <p
+        class="relative z-10 text-right text-xs font-bold leading-snug text-white sm:text-sm lg:text-[15px]"
+      >
+        {message}
+        {" "}
+        <a href={linkHref} class="emergency-ribbon__cta">
+          {linkLabel}
+          <span class="sr-only"> — emergency and contact information</span>
+        </a>
+      </p>
+    </div>
+  </div>
+</aside>
+
+<style>
+  /* Slanted left edge on the panel itself (top-left further left than bottom-left) */
+  .emergency-ribbon__panel {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 14% 100%);
+  }
+
+  @media (min-width: 640px) {
+    .emergency-ribbon__panel {
+      clip-path: polygon(0 0, 100% 0, 100% 100%, 12% 100%);
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .emergency-ribbon__panel {
+      clip-path: polygon(0 0, 100% 0, 100% 100%, 10% 100%);
+    }
+  }
+
+  .emergency-ribbon__cta {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+    text-decoration-thickness: 1px;
+    transition:
+      opacity 0.25s ease,
+      text-decoration-thickness 0.25s ease,
+      text-underline-offset 0.25s ease;
+  }
+
+  .emergency-ribbon__cta:hover {
+    opacity: 0.92;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.28em;
+  }
+
+  .emergency-ribbon__cta:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+</style>

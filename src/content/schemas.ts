@@ -241,6 +241,167 @@ export const siteFooterPropsSchema = z.object({
     .optional(),
 });
 
+/** Sec006 — MedicalSplitSimple */
+export const medicalSplitSimplePropsSchema = z.object({
+  heading: z.string(),
+  contentBlocks: z.array(
+    z.object({
+      title: z.string(),
+      description: z.string(),
+      link: z
+        .object({
+          url: z.string(),
+          label: z.string(),
+        })
+        .optional(),
+    }),
+  ),
+  button: z.object({
+    link: z.string(),
+    label: z.string(),
+  }),
+  image: z.string(),
+  imageAlt: z.string(),
+});
+
+/** Reusable emergency top strip (Sec007, other pages). */
+export const emergencyTopBarPropsSchema = z.object({
+  message: z.string(),
+  linkLabel: z.string(),
+  linkHref: z.string(),
+});
+
+/** Sec008 — HospitalAboutSection */
+export const hospitalAboutPropsSchema = z.object({
+  heading: z.string(),
+  highlight: z.string(),
+  descriptionOne: z.string(),
+  descriptionTwo: z.string(),
+  images: z.object({
+    mainTop: imageSchema,
+    smallTop: imageSchema,
+    bottomImage: imageSchema,
+  }),
+});
+
+/** Sec009 — SpecializedDepartments */
+export const specializedDepartmentsPropsSchema = z.object({
+  heading: z.string(),
+  description: z.string(),
+  backgroundImage: imageSchema,
+  departments: z
+    .array(
+      z.object({
+        title: z.string(),
+        description: z.string(),
+        /** Renders a built-in medical SVG in Sec009 (preferred over external icon URLs). */
+        iconKey: z.enum([
+          "emergency",
+          "cardiology",
+          "orthopedics",
+          "neurology",
+          "general-medicine",
+        ]),
+        icon: imageSchema.optional(),
+        href: z.string().optional(),
+      }),
+    )
+    .min(1),
+});
+
+/** Sec010 — HealthcareAboutSection */
+export const healthcareAboutPropsSchema = z.object({
+  subHeading: z.string(),
+  heading: z.string(),
+  description: z.string(),
+  image: imageSchema,
+  features: z
+    .array(
+      z.object({
+        title: z.string(),
+        description: z.string(),
+        iconKey: z.enum([
+          "expert-doctors",
+          "diagnostics",
+          "patient-care",
+          "multispecialty",
+        ]),
+      }),
+    )
+    .min(1),
+});
+
+/** Sec011 — HospitalCommitmentSection */
+export const hospitalCommitmentPropsSchema = z.object({
+  subHeading: z.string(),
+  heading: z.string(),
+  description: z.string(),
+  backgroundImage: imageSchema,
+  stats: z
+    .array(
+      z.object({
+        number: z.string(),
+        title: z.string(),
+        description: z.string(),
+        iconKey: z.enum(["experience", "patients", "specialists"]),
+      }),
+    )
+    .min(1),
+});
+
+/** Sec012 — AppointmentBookingSection */
+export const appointmentBookingPropsSchema = z.object({
+  heading: z.string(),
+  description: z.string(),
+  backgroundImage: imageSchema,
+  features: z.array(z.string()).min(1),
+  form: z.object({
+    title: z.string(),
+    subtitle: z.string(),
+    buttonText: z.string(),
+    phoneHref: z.string().optional(),
+  }),
+  formFields: z
+    .object({
+      name: z.string(),
+      message: z.string(),
+      phone: z.string(),
+      date: z.string(),
+    })
+    .optional(),
+});
+
+/** Sec007 — MedicalHeroSection */
+export const medicalHeroPropsSchema = z.object({
+  topBar: z
+    .object({
+      message: z.string().optional(),
+      linkLabel: z.string(),
+      linkHref: z.string().optional(),
+      /** Legacy JSON field names */
+      text: z.string().optional(),
+      link: z.string().optional(),
+    })
+    .transform((bar) => ({
+      message: bar.message ?? bar.text ?? "",
+      linkLabel: bar.linkLabel,
+      linkHref: bar.linkHref ?? bar.link ?? "/contact",
+    })),
+  images: z.array(imageSchema).min(1),
+  subtitle: z.string(),
+  headingFirst: z.string(),
+  headingSecond: z.string(),
+  description: z.string(),
+  callButton: z.object({
+    number: z.string(),
+    label: z.string(),
+  }),
+  secondaryButton: z.object({
+    link: z.string(),
+    label: z.string(),
+  }),
+});
+
 /* ------------------------------- Page meta ------------------------------- */
 
 export const pageMetaSchema = z.object({
@@ -273,6 +434,13 @@ export const homePageSchema = z.object({
   }),
 
   content: z.object({
+    medicalHero: medicalHeroPropsSchema.optional(),
+    medicalSplitSimple: medicalSplitSimplePropsSchema.optional(),
+    hospitalAbout: hospitalAboutPropsSchema.optional(),
+    specializedDepartments: specializedDepartmentsPropsSchema.optional(),
+    healthcareAbout: healthcareAboutPropsSchema.optional(),
+    hospitalCommitment: hospitalCommitmentPropsSchema.optional(),
+    appointmentBooking: appointmentBookingPropsSchema.optional(),
     hero: heroPropsSchema.optional(),
     intro: introSplitPropsSchema.optional(),
     whyChooseUs: featureGridPropsSchema.optional(),
@@ -286,9 +454,11 @@ export const homePageSchema = z.object({
     contacts: contactCardsPropsSchema.optional(),
   }),
 
-  footer: z.object({
-    siteFooter: siteFooterPropsSchema.optional(),
-  }),
+  footer: z
+    .object({
+      siteFooter: siteFooterPropsSchema.optional(),
+    })
+    .optional(),
 });
 
 export type HomePageContent = z.infer<typeof homePageSchema>;

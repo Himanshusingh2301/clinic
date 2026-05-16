@@ -4,13 +4,13 @@
    Tailwind v4 turns each `--color-*` token into a full utility set
    (`bg-brand`, `text-brand`, `border-brand`, `bg-brand/30`, etc.). */
 @theme {
-  --color-brand: #e89938;
-  --color-brand-hover: #d98730;
-  --color-brand-tint: #fff7ec;
-  --color-brand-tint-soft: #fff4e7;
-  --color-brand-tint-pale: #fff8ef;
-  --color-brand-tint-warm: #fff6e8;
-  --color-brand-tint-cream: #fffdf8;
+  --color-brand: #013236;
+  --color-brand-hover: #012a2d;
+  --color-brand-tint: #e8f4f5;
+  --color-brand-tint-soft: #ecf6f7;
+  --color-brand-tint-pale: #f0f8f9;
+  --color-brand-tint-warm: #e6f2f3;
+  --color-brand-tint-cream: #f7fcfc;
 }
 
 /* Prevent horizontal scrollbar / page jiggle without affecting vertical scroll

@@ -1,0 +1,96 @@
+---
+import type { z } from "zod";
+import type { medicalSplitSimplePropsSchema } from "../content/schemas";
+
+export interface Props extends z.infer<typeof medicalSplitSimplePropsSchema> {}
+
+const {
+  heading,
+  contentBlocks,
+  button,
+  image,
+  imageAlt,
+} = Astro.props;
+---
+
+<section
+  id="services"
+  class="w-full bg-[#f5f5f5]"
+  aria-labelledby="medical-simple-heading"
+  itemscope
+  itemtype="https://schema.org/WebPageElement"
+>
+  <meta itemprop="name" content={heading} />
+
+  <div
+    class="mx-auto grid min-h-[70vh] max-w-[1200px] items-center gap-12 px-6 py-16 sm:px-10 lg:grid-cols-2 lg:px-16"
+  >
+    <div class="max-w-[560px]">
+      <h2
+        id="medical-simple-heading"
+        class="text-4xl leading-[1.05] tracking-[-1px] text-[#111] sm:text-5xl lg:text-4xl"
+      >
+        {heading}
+      </h2>
+
+      <div class="mt-5 space-y-5">
+        {contentBlocks.map((item) => (
+          <article
+            class="space-y-2"
+            itemscope
+            itemtype="https://schema.org/Article"
+          >
+            <meta itemprop="headline" content={item.title} />
+            <h3 class="text-2xl leading-tight text-black">
+              {item.title}
+            </h3>
+
+            <p
+              class="text-[16px] leading-[1.8] text-[#111]"
+              itemprop="description"
+            >
+              {item.description}
+              {item.link && (
+                <>
+                  {" "}
+                  <a
+                    href={item.link.url}
+                    class="underline underline-offset-4 transition hover:text-brand focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+                  >
+                    {item.link.label}
+                  </a>
+                </>
+              )}
+            </p>
+          </article>
+        ))}
+      </div>
+
+      <p class="mt-10">
+        <a
+          href={button.link}
+          class="inline-flex min-h-[48px] items-center justify-center rounded-full border-2 border-brand px-10 text-[18px] font-medium text-brand transition duration-300 hover:bg-brand hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+        >
+          {button.label}
+        </a>
+      </p>
+    </div>
+
+    <figure class="relative m-0">
+      <div class="overflow-hidden rounded-[14px]">
+        <img
+          src={image}
+          alt={imageAlt}
+          width="900"
+          height="1100"
+          sizes="(min-width: 1024px) 50vw, 100vw"
+          loading="lazy"
+          decoding="async"
+          class="h-full max-h-[520px] w-full object-cover transition duration-500 hover:scale-105"
+          itemprop="image"
+        />
+      </div>
+      <figcaption class="sr-only">{imageAlt}</figcaption>
+    </figure>
+  </div>
+</section>

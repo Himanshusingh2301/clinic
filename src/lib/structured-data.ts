@@ -43,6 +43,8 @@ export interface LocalBusinessInput {
   sameAs?: string[];
   /** e.g. ["Mo-Sa 08:00-18:00"] */
   openingHours?: string[];
+  /** Schema.org type — e.g. MedicalClinic, Physician, LocalBusiness */
+  businessType?: string;
 }
 
 export function localBusinessSchema(input: LocalBusinessInput): Json {
@@ -57,7 +59,7 @@ export function localBusinessSchema(input: LocalBusinessInput): Json {
 
   return compact({
     "@context": "https://schema.org",
-    "@type": "LocalBusiness",
+    "@type": input.businessType ?? "LocalBusiness",
     "@id": `${input.url.replace(/\/$/, "")}/#business`,
     name: input.name,
     url: input.url,
@@ -109,6 +111,33 @@ export function serviceSchema(input: ServiceSchemaInput): Json {
 export interface FaqItem {
   question: string;
   answer: string;
+}
+
+export interface WebPageInput {
+  name: string;
+  description: string;
+  url: string;
+  primaryImage?: string;
+  /** @id of the related organization (e.g. /#business) */
+  publisherId?: string;
+}
+
+export function webPageSchema(input: WebPageInput): Json {
+  return compact({
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": `${input.url.replace(/\/$/, "")}/#webpage`,
+    name: input.name,
+    description: input.description,
+    url: input.url,
+    primaryImageOfPage: input.primaryImage,
+    isPartOf: input.publisherId
+      ? { "@id": input.publisherId }
+      : undefined,
+    publisher: input.publisherId
+      ? { "@id": input.publisherId }
+      : undefined,
+  });
 }
 
 export function faqPageSchema(items: FaqItem[]): Json | null {

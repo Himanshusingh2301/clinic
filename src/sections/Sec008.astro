@@ -1,0 +1,221 @@
+---
+import type { z } from "zod";
+import type { hospitalAboutPropsSchema } from "../content/schemas";
+
+export interface Props extends z.infer<typeof hospitalAboutPropsSchema> {}
+
+const { heading, highlight, descriptionOne, descriptionTwo, images } =
+  Astro.props;
+
+const sectionHeading = `${heading} ${highlight}`.trim();
+
+const highlights = [
+  "Multispecialty care under one roof",
+  "Advanced diagnostics & modern infrastructure",
+  "Patient-first protocols in Lucknow",
+];
+---
+
+<section
+  id="about"
+  class="relative overflow-hidden bg-linear-to-b from-brand-tint-cream via-white to-brand-tint-pale py-16 sm:py-20 lg:py-24"
+  aria-labelledby="hospital-about-heading"
+  itemscope
+  itemtype="https://schema.org/AboutPage"
+>
+  <meta itemprop="name" content={sectionHeading} />
+
+  <div
+    class="pointer-events-none absolute -left-24 top-8 h-72 w-72 rounded-full bg-brand/8 blur-3xl"
+    aria-hidden="true"
+  />
+  <div
+    class="pointer-events-none absolute -right-16 bottom-0 h-80 w-80 rounded-full bg-[#567b67]/10 blur-3xl"
+    aria-hidden="true"
+  />
+
+  <div
+    class="relative mx-auto grid max-w-7xl items-center gap-12 px-6 sm:gap-14 sm:px-10 lg:grid-cols-2 lg:gap-16 lg:px-12 xl:gap-20 xl:px-16"
+  >
+    <!-- Image collage -->
+    <div
+      class="about-collage relative order-1 mx-auto aspect-[4/5] w-full max-w-[520px] sm:max-w-[560px] lg:order-none lg:mx-0 lg:max-w-none lg:aspect-auto lg:h-[min(520px,46vw)] lg:min-h-[440px]"
+    >
+      <figure
+        class="about-collage__portrait group absolute left-0 top-0 z-10 m-0 h-[68%] w-[58%] overflow-hidden rounded-tl-[2.75rem] rounded-tr-2xl rounded-br-2xl rounded-bl-2xl shadow-[0_28px_60px_-16px_rgba(1,50,54,0.35)] ring-[5px] ring-white"
+      >
+        <img
+          src={images.mainTop.src}
+          alt={images.mainTop.alt}
+          width="420"
+          height="560"
+          sizes="(min-width: 1024px) 320px, 55vw"
+          loading="lazy"
+          decoding="async"
+          class="h-full w-full object-cover object-[center_20%] transition duration-700 ease-out group-hover:scale-[1.05]"
+          itemprop="image"
+        />
+      </figure>
+
+      <figure
+        class="about-collage__landscape group absolute left-[36%] top-[44%] z-20 m-0 h-[44%] w-[68%] overflow-hidden rounded-2xl shadow-[0_24px_50px_-12px_rgba(1,50,54,0.4)] ring-[5px] ring-white sm:left-[38%] sm:top-[46%] lg:left-[40%] lg:top-[48%]"
+      >
+        <img
+          src={images.bottomImage.src}
+          alt={images.bottomImage.alt}
+          width="560"
+          height="360"
+          sizes="(min-width: 1024px) 380px, 60vw"
+          loading="lazy"
+          decoding="async"
+          class="h-full w-full object-cover object-center transition duration-700 ease-out group-hover:scale-[1.05]"
+        />
+      </figure>
+
+      <figure
+        class="about-collage__float group absolute right-0 top-[2%] z-30 m-0 h-[32%] w-[38%] min-w-[108px] overflow-hidden rounded-[1.35rem] bg-white p-2.5 shadow-[0_20px_45px_-10px_rgba(15,45,52,0.28)] transition duration-500 ease-out hover:-translate-y-1 hover:shadow-[0_28px_55px_-12px_rgba(15,45,52,0.32)] sm:p-3"
+      >
+        <img
+          src={images.smallTop.src}
+          alt={images.smallTop.alt}
+          width="220"
+          height="220"
+          sizes="(min-width: 1024px) 200px, 32vw"
+          loading="lazy"
+          decoding="async"
+          class="h-full w-full rounded-xl object-cover object-center transition duration-700 ease-out group-hover:scale-[1.06]"
+        />
+      </figure>
+
+      <div
+        class="absolute bottom-[6%] left-[4%] z-40 flex items-center gap-3 rounded-2xl bg-white/95 px-4 py-3 shadow-lg ring-1 ring-brand/10 backdrop-blur-sm"
+        aria-hidden="true"
+      >
+        <span
+          class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand text-lg font-bold text-white"
+        >
+          24
+        </span>
+        <span class="text-left leading-tight">
+          <span class="block text-sm font-semibold text-brand">Emergency</span>
+          <span class="block text-xs text-[#6d7682]">Care available</span>
+        </span>
+      </div>
+    </div>
+
+    <!-- Copy -->
+    <article class="relative z-10 order-2 lg:order-none">
+      <p
+        class="inline-flex items-center gap-2 rounded-full border border-brand/15 bg-white px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-brand shadow-sm"
+      >
+        <span class="h-1.5 w-1.5 rounded-full bg-[#567b67]" aria-hidden="true"></span>
+        About our hospital
+      </p>
+
+      <h2
+        id="hospital-about-heading"
+        class="mt-5 max-w-[640px] text-[1.75rem] font-semibold leading-[1.12] tracking-[-0.02em] text-brand sm:text-4xl lg:text-[2.35rem]"
+      >
+        {heading}
+        <span class="mt-1 block text-[#567b67] sm:mt-0 sm:inline sm:pl-1">
+          {highlight}
+        </span>
+      </h2>
+
+      <div
+        class="mt-3 h-1 w-16 rounded-full bg-linear-to-r from-brand to-[#567b67]"
+        aria-hidden="true"
+      ></div>
+
+      <div
+        class="mt-7 space-y-5 text-base leading-[1.85] text-[#5c6773] sm:text-[17px]"
+        itemprop="description"
+      >
+        <p
+          set:html={descriptionOne}
+          class="[&_strong]:font-semibold [&_strong]:text-brand"
+        />
+        <p>{descriptionTwo}</p>
+      </div>
+
+      <ul class="mt-8 space-y-3" role="list">
+        {
+          highlights.map((item) => (
+            <li class="flex items-start gap-3 text-[15px] leading-snug text-[#4a5568]">
+              <span
+                class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-brand-tint text-brand"
+                aria-hidden="true"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                  class="h-3.5 w-3.5"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z"
+                    clip-rule="evenodd"
+                  />
+                </svg>
+              </span>
+              {item}
+            </li>
+          ))
+        }
+      </ul>
+
+      <p class="mt-10">
+        <a
+          href="/about"
+          class="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full bg-brand px-8 text-[15px] font-semibold text-white shadow-[0_12px_28px_-8px_rgba(1,50,54,0.55)] transition duration-300 hover:bg-brand-hover hover:shadow-[0_16px_32px_-8px_rgba(1,50,54,0.5)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+        >
+          Learn more about us
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 20 20"
+            fill="currentColor"
+            class="h-4 w-4"
+            aria-hidden="true"
+          >
+            <path
+              fill-rule="evenodd"
+              d="M3 10a.75.75 0 0 1 .75-.75h10.638L10.23 5.29a.75.75 0 1 1 1.04-1.08l5.5 5.25a.75.75 0 0 1 0 1.08l-5.5 5.25a.75.75 0 1 1-1.04-1.08l4.158-3.96H3.75A.75.75 0 0 1 3 10Z"
+              clip-rule="evenodd"
+            />
+          </svg>
+        </a>
+      </p>
+    </article>
+  </div>
+</section>
+
+<style>
+  @media (min-width: 1024px) {
+    .about-collage__portrait {
+      height: 72%;
+      width: 56%;
+      border-top-left-radius: 3.25rem;
+    }
+
+    .about-collage__landscape {
+      left: 41%;
+      top: 50%;
+      height: 46%;
+      width: 66%;
+    }
+
+    .about-collage__float {
+      height: 34%;
+      width: 36%;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .about-collage img,
+    .about-collage figure,
+    .about-collage a {
+      transition: none !important;
+    }
+  }
+</style>

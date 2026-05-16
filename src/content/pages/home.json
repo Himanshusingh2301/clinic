@@ -1,488 +1,223 @@
 {
   "meta": {
-    "title": "Leak Detection Atlanta, GA | Fast & Accurate Service",
-    "description": "Professional leak detection in Atlanta, GA. Locate water, slab, gas, and pool leaks with non-invasive technology and same-day response.",
-    "ogImage": "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1200&q=80",
+    "title": "Expert Medical Care | Caring for Your Well-being",
+    "description": "Pioneering healthcare excellence with cutting-edge technology, compassionate professionals, and personalized care for optimal well-being.",
+    "ogImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHnukzt-g2KjSua8T8qYMYOQcJ-B08CHsEZg&s",
     "lang": "en"
   },
 
   "header": {
     "navbar": {
       "logo": {
-        "primary": "Atlanta Leak Detection Pros",
-        "secondary": "Fast & Accurate Leak Detection",
+        "primary": "HealthCare",
+        "secondary": "Medical Center",
         "href": "/"
       },
       "navItems": [
-        {
-          "label": "Home",
-          "href": "/"
-        },
-        {
-          "label": "Services",
-          "href": "#services",
-          "children": [
-            {
-              "label": "Water Leak Detection",
-              "href": "/water-leak-detection"
-            },
-            {
-              "label": "Slab Leak Detection",
-              "href": "/slab-leak-detection"
-            },
-            {
-              "label": "Gas Leak Detection",
-              "href": "/gas-leak-detection"
-            },
-            {
-              "label": "Pool Leak Detection",
-              "href": "/pool-leak-detection"
-            }
-          ]
-        },
-        {
-          "label": "About",
-          "href": "/about/"
-        },
-        {
-          "label": "FAQs",
-          "href": "#faqs"
-        },
-        {
-          "label": "Contact",
-          "href": "#contact"
-        }
+        { "label": "Home", "href": "/" },
+        { "label": "Services", "href": "#services" },
+        { "label": "About", "href": "#about" },
+        { "label": "Departments", "href": "#departments" },
+        { "label": "Contact", "href": "/contact" }
       ],
       "cta": {
         "label": "Call Now",
-        "href": "tel:+14045550199"
+        "href": "tel:+911234567890"
       }
     }
   },
 
   "content": {
-    "hero": {
-      "heading": "Professional Leak Detection Services in Atlanta, GA",
-      "cta": {
-        "label": "Schedule Leak Inspection",
-        "href": "#contact"
+    "medicalHero": {
+      "topBar": {
+        "message": "Contact us for emergency services, available 24/7. Your well-being matters.",
+        "linkLabel": "Connect Now",
+        "linkHref": "/contact"
       },
-      "image": {
-        "src": "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Technician performing leak detection service in Atlanta home"
-      }
-    },
-
-    "intro": {
-      "heading": "Trusted Leak Detection Specialists Serving Atlanta",
-      "paragraphs": [
-        "Hidden leaks can quietly damage your property, increase water bills, and create long-term structural issues if left untreated. Our Atlanta leak detection experts use advanced non-invasive technology to pinpoint leaks quickly and accurately without unnecessary damage to your walls, floors, or landscaping.",
-        "We provide residential and commercial leak detection services throughout Atlanta, helping homeowners and businesses detect slab leaks, underground pipe leaks, gas leaks, and pool leaks with precision. Our goal is to save you time, money, and stress by identifying the exact source of the problem fast."
-      ],
-      "image": {
-        "src": "https://i.pinimg.com/736x/4e/f8/ed/4ef8ed22e71175d36b6a8e3fac537eec.jpg",
-        "alt": "Leak detection technician inspecting plumbing system"
-      }
-    },
-
-    "whyChooseUs": {
-      "heading": "Why Choose Our Atlanta Leak Detection Team",
-      "intro": "Fast, non-invasive leak detection across the Atlanta metro. Accurate findings, clear written reports, and respect for your property — every job.",
-      "columns": 4,
-      "items": [
-        {
-          "title": "Non-Invasive Technology",
-          "description": "Acoustic listening, thermal imaging, tracer gas, and pressure testing locate leaks without tearing into walls, floors, or slabs."
-        },
-        {
-          "title": "Fast Atlanta-Wide Response",
-          "description": "Same-day and next-day inspection slots across metro Atlanta for urgent water, slab, gas, and pool leaks."
-        },
-        {
-          "title": "Licensed & Insured",
-          "description": "All work is performed by licensed leak detection specialists carrying full liability and workers' compensation insurance."
-        },
-        {
-          "title": "Clear Findings Reports",
-          "description": "Every inspection ends with a written report covering leak location, severity, and the exact repair scope your plumber needs."
-        }
-      ]
-    },
-
-    "about": {
-      "heading": "Reliable Leak Detection Services for Homes & Businesses",
-      "paragraphs": [
-        "At Atlanta Leak Detection Pros, we focus on identifying hidden leaks before they become expensive disasters. Whether you have unexplained water bills, damp spots, low water pressure, or suspect a gas leak, our specialists are ready to help.",
-        "Our leak detection process is designed to be accurate, efficient, and minimally disruptive. We work with homeowners, property managers, restaurants, office buildings, and commercial facilities across Atlanta.",
-        "From slab leaks under concrete foundations to underground water line leaks and swimming pool leaks, we deliver professional solutions backed by modern diagnostic technology."
-      ],
-      "cta": {
-        "label": "Request a Free Estimate",
-        "href": "#contact"
-      },
-      "form": {
-        "action": "/contact",
-        "method": "POST",
-        "submitLabel": "Book Inspection",
-        "services": [
-          "Water Leak Detection",
-          "Slab Leak Detection",
-          "Gas Leak Detection",
-          "Pool Leak Detection"
-        ]
-      }
-    },
-
-    "services": {
-      "heading": "Our Leak Detection Services in Atlanta",
-      "items": [
-        {
-          "title": "Water Leak Detection",
-          "href": "/water-leak-detection",
-          "paragraphs": [
-            "Hidden water leaks can lead to mold growth, structural damage, and high utility bills. Our team uses advanced leak detection equipment to identify hidden plumbing leaks inside walls, ceilings, floors, and underground pipes.",
-            "We help Atlanta homeowners locate leaks quickly and accurately while minimizing damage to the property."
-          ],
-          "image": {
-            "src": "https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=1200&q=80",
-            "alt": "Water leak detection service in Atlanta home"
-          },
-          "bullets": [
-            {
-              "label": "Hidden Pipe Leaks",
-              "description": "Locate leaks inside walls, ceilings, and underground plumbing systems."
-            },
-            {
-              "label": "Moisture Detection",
-              "description": "Identify hidden moisture before mold and water damage spread."
-            },
-            {
-              "label": "Accurate Diagnostics",
-              "description": "Use electronic leak detection tools for precise leak location."
-            }
-          ]
-        },
-        {
-          "title": "Slab Leak Detection",
-          "href": "/slab-leak-detection",
-          "paragraphs": [
-            "Slab leaks can damage your foundation and create serious structural problems if ignored. We specialize in detecting leaks beneath concrete slabs using non-invasive technology.",
-            "Our Atlanta slab leak detection specialists identify the source of the issue quickly so repairs can begin before further damage occurs."
-          ],
-          "image": {
-            "src": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80",
-            "alt": "Slab leak detection beneath concrete foundation"
-          },
-          "bullets": [
-            {
-              "label": "Foundation Leak Detection",
-              "description": "Find hidden leaks beneath concrete slab foundations."
-            },
-            {
-              "label": "Thermal Imaging",
-              "description": "Use advanced imaging tools to detect temperature changes caused by leaks."
-            },
-            {
-              "label": "Prevent Structural Damage",
-              "description": "Early slab leak detection helps protect your property foundation."
-            }
-          ]
-        },
-        {
-          "title": "Gas Leak Detection",
-          "href": "/gas-leak-detection",
-          "paragraphs": [
-            "Gas leaks can be dangerous and should never be ignored. Our trained technicians provide fast and accurate gas leak detection services throughout Atlanta.",
-            "We use specialized detection equipment to identify gas leaks safely and help protect your home or commercial property."
-          ],
-          "image": {
-            "src": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
-            "alt": "Gas leak detection technician using equipment"
-          },
-          "bullets": [
-            {
-              "label": "Emergency Response",
-              "description": "Fast assistance for suspected gas leaks and hazardous situations."
-            },
-            {
-              "label": "Advanced Gas Detection",
-              "description": "Sensitive equipment accurately identifies leak locations."
-            },
-            {
-              "label": "Safety Focused",
-              "description": "Protect your family and property with immediate leak inspections."
-            }
-          ]
-        },
-        {
-          "title": "Pool Leak Detection",
-          "href": "/pool-leak-detection",
-          "paragraphs": [
-            "Swimming pool leaks can waste water, damage surrounding structures, and increase maintenance costs. We provide professional pool leak detection services for residential and commercial pools in Atlanta.",
-            "Our specialists inspect pool plumbing, liners, fittings, and underground lines to locate leaks accurately."
-          ],
-          "image": {
-            "src": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=1200&q=80",
-            "alt": "Pool leak detection service in Atlanta"
-          },
-          "bullets": [
-            {
-              "label": "Underground Pool Leaks",
-              "description": "Detect hidden leaks in underground pool plumbing systems."
-            },
-            {
-              "label": "Pool Equipment Inspection",
-              "description": "Inspect pumps, filters, and fittings for leak sources."
-            },
-            {
-              "label": "Water Loss Solutions",
-              "description": "Reduce excessive water loss and improve pool efficiency."
-            }
-          ]
-        }
-      ]
-    },
-
-    "proVsDiy": {
-      "heading": "Professional Leak Detection vs DIY Methods",
-      "intro": "While DIY methods may identify visible leaks, professional leak detection services provide accurate results without unnecessary property damage.",
-      "columns": [
-        "Feature",
-        "DIY Leak Checks",
-        "Professional Leak Detection"
-      ],
-      "rows": [
-        [
-          "Accuracy",
-          "Limited visual inspection",
-          "Advanced electronic detection technology"
-        ],
-        [
-          "Hidden Leak Detection",
-          "Difficult to locate underground leaks",
-          "Precise identification of hidden leaks"
-        ],
-        [
-          "Property Damage",
-          "May require guessing and wall removal",
-          "Non-invasive diagnostic methods"
-        ],
-        [
-          "Time Required",
-          "Can take days or weeks",
-          "Fast professional inspections"
-        ],
-        [
-          "Long-Term Cost",
-          "Higher risk of missed leaks",
-          "Early detection reduces repair costs"
-        ]
-      ],
-      "highlightColumn": 2
-    },
-
-    "midCta": {
-      "heading": "Stop Hidden Leaks Before They Cause Major Damage",
-      "body": "Schedule professional leak detection services in Atlanta today and protect your property from costly water and gas damage.",
-      "cta": {
-        "label": "Call for Leak Detection",
-        "href": "tel:+14045550199"
-      },
-      "variant": "primary"
-    },
-
-    "benefits": {
-      "heading": "Benefits of Professional Leak Detection",
-      "columns": 3,
-      "items": [
-        {
-          "title": "Lower Utility Bills",
-          "description": "Detecting leaks early helps reduce unnecessary water and gas waste."
-        },
-        {
-          "title": "Prevent Property Damage",
-          "description": "Avoid structural damage, mold growth, and foundation issues caused by hidden leaks."
-        },
-        {
-          "title": "Improve Safety",
-          "description": "Professional gas leak detection helps protect your family and property."
-        },
-        {
-          "title": "Accurate Results",
-          "description": "Modern leak detection tools identify problems quickly and precisely."
-        },
-        {
-          "title": "Minimize Repairs",
-          "description": "Non-invasive methods reduce unnecessary wall, floor, and landscaping damage."
-        },
-        {
-          "title": "Peace of Mind",
-          "description": "Know your plumbing and gas systems are functioning safely and efficiently."
-        }
-      ]
-    },
-
-    "process": {
-      "heading": "Our Leak Detection Process",
-      "intro": "We follow a proven process to identify leaks accurately while minimizing disruption to your property.",
-      "steps": [
-        {
-          "title": "Initial Inspection",
-          "description": "We assess signs of leaks, review your concerns, and inspect the affected areas."
-        },
-        {
-          "title": "Advanced Leak Detection",
-          "description": "Our technicians use electronic tools, thermal imaging, and acoustic equipment to locate the leak."
-        },
-        {
-          "title": "Precise Diagnosis",
-          "description": "We identify the exact source of the leak and explain the issue clearly."
-        },
-        {
-          "title": "Repair Recommendations",
-          "description": "You receive honest recommendations for repair solutions and next steps."
-        }
-      ],
+      "subtitle": "Empowering Health with Expert Medical Care",
+      "headingFirst": "Caring for",
+      "headingSecond": "Your Well-being",
+      "description": "Pioneering healthcare excellence with cutting-edge technology, compassionate professionals, and personalized care for optimal well-being.",
       "images": [
         {
-          "src": "https://i.pinimg.com/736x/4e/f8/ed/4ef8ed22e71175d36b6a8e3fac537eec.jpg",
-          "alt": "Leak detection inspection process"
+          "src": "https://i.pinimg.com/736x/cc/fd/5d/ccfd5d40b9a0859f0d7209e5f7006edb.jpg",
+          "alt": "Medical team providing compassionate healthcare to a patient in a modern clinic"
         },
         {
-          "src": "https://i.pinimg.com/736x/4e/f8/ed/4ef8ed22e71175d36b6a8e3fac537eec.jpg",
-          "alt": "Leak detection inspection process"
-        },
-        {
-          "src": "https://i.pinimg.com/736x/4e/f8/ed/4ef8ed22e71175d36b6a8e3fac537eec.jpg",
-          "alt": "Leak detection inspection process"
-        },
-        {
-          "src": "https://images.unsplash.com/photo-1628744448840-55bdb2497bd4?auto=format&fit=crop&w=1200&q=80",
-          "alt": "Technician using leak detection equipment"
+          "src": "https://i1-e.pinimg.com/736x/28/bd/af/28bdaf21fc46ebaed8a723d531240b86.jpg",
+          "alt": "Healthcare professionals collaborating on patient care in a hospital setting"
         }
       ],
-      "reverse": false
+      "callButton": {
+        "label": "Call Now",
+        "number": "+911234567890"
+      },
+      "secondaryButton": {
+        "label": "Book Appointment",
+        "link": "#appointment"
+      }
     },
 
-    "faqs": {
-      "heading": "Frequently Asked Questions",
-      "items": [
+    "medicalSplitSimple": {
+      "heading": "Healing starts here",
+      "contentBlocks": [
         {
-          "question": "What are common signs of a hidden water leak?",
-          "answer": "Common signs include unusually high water bills, damp spots, mold growth, low water pressure, and sounds of running water when fixtures are turned off."
+          "title": "The right answers the first time",
+          "description": "Effective treatment depends on getting the right diagnosis. Our experts diagnose and treat the toughest medical challenges."
         },
         {
-          "question": "How do professionals detect hidden leaks?",
-          "answer": "We use advanced equipment such as acoustic listening devices, thermal imaging cameras, moisture meters, and electronic leak detection tools."
-        },
-        {
-          "question": "Can you detect leaks without damaging walls or floors?",
-          "answer": "Yes. Our non-invasive leak detection methods allow us to locate leaks accurately while minimizing unnecessary demolition."
-        },
-        {
-          "question": "How serious is a slab leak?",
-          "answer": "Slab leaks can weaken foundations, damage flooring, and increase water bills. Early detection is important to prevent costly structural issues."
-        },
-        {
-          "question": "Do you provide emergency gas leak detection?",
-          "answer": "Yes. We respond quickly to suspected gas leaks and use specialized equipment to locate leaks safely."
-        },
-        {
-          "question": "How long does leak detection take?",
-          "answer": "Most leak detection inspections can be completed within a few hours depending on the complexity and location of the leak."
+          "title": "The world's best hospital",
+          "description": "Mayo Clinic is the No. 1 hospital in the world according to Newsweek.",
+          "link": {
+            "label": "Learn more about our top-ranked specialties.",
+            "url": "/specialties"
+          }
         }
       ],
-      "defaultOpenIndex": 0
+      "button": {
+        "label": "Why choose Mayo Clinic",
+        "link": "/about"
+      },
+      "image": "https://i1-e.pinimg.com/736x/71/50/0b/71500bc6a510bdf5e6b388baa1ae63d7.jpg",
+      "imageAlt": "Professional medical staff helping patient"
     },
 
-    "contacts": {
-      "heading": "Contact Our Atlanta Leak Detection Team",
-      "items": [
+    "hospitalAbout": {
+      "heading": "Best Hospital in Lucknow for",
+      "highlight": "Complete Medical Care",
+      "descriptionOne": "Dr. KNS Memorial Hospital is one of the best multispecialty hospitals in Lucknow, which provides full, quality, and caring services in a single location. The institution is a recognized <strong>top hospital in Lucknow</strong> and it is dedicated to medical excellence, patient safety and high quality treatment protocols.",
+      "descriptionTwo": "The hospital has modern infrastructure, qualified professionals and advanced diagnostic equipment which makes sure that all patients are positively diagnosed and treated. Being a multispecialty hospital near you, it is a combination of medical knowledge and empathy and is the best trusted healthcare partner in Lucknow.",
+      "images": {
+        "mainTop": {
+          "src": "https://i1-e.pinimg.com/736x/d9/69/10/d96910980844a5bc71b3dc0bca7cab87.jpg",
+          "alt": "Surgeon in operating theatre at Dr. KNS Memorial Hospital, Lucknow"
+        },
+        "smallTop": {
+          "src": "https://i1-e.pinimg.com/736x/28/0c/1d/280c1d0e44f0def7a920cd6b545edd0d.jpg",
+          "alt": "Surgical team using advanced medical equipment during a procedure"
+        },
+        "bottomImage": {
+          "src": "https://i.pinimg.com/736x/b9/06/55/b90655557e5e59cd00f3b972416056fc.jpg",
+          "alt": "Medical professional providing advanced surgical care in a modern hospital"
+        }
+      }
+    },
+
+    "specializedDepartments": {
+      "heading": "Multispecialty Departments",
+      "description": "At Dr. KNS Memorial Hospital, Lucknow, patients receive coordinated care across leading specialties — backed by modern diagnostics, experienced consultants, and 24/7 emergency support.",
+      "backgroundImage": {
+        "src": "https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=1920&q=80",
+        "alt": "Medical team at Dr. KNS Memorial Hospital multispecialty facility in Lucknow"
+      },
+      "departments": [
         {
-          "type": "phone",
-          "label": "Phone",
-          "value": "(404) 555-0199",
-          "href": "tel:+14045550199"
+          "title": "Emergency & Critical Care",
+          "description": "24/7 emergency response, ICU care, and rapid triage for trauma and critical illnesses — so families in Lucknow get immediate, life-saving support when it matters most.",
+          "iconKey": "emergency",
+          "href": "tel:+911234567890"
         },
         {
-          "type": "email",
-          "label": "Email",
-          "value": "info@atlantaleakdetectionpros.com",
-          "href": "mailto:info@atlantaleakdetectionpros.com"
+          "title": "Cardiology & Heart Care",
+          "description": "ECG, echocardiography, angiography, and expert management of hypertension, heart failure, and cardiac emergencies under one trusted Lucknow hospital.",
+          "iconKey": "cardiology",
+          "href": "/contact"
         },
         {
-          "type": "address",
-          "label": "Service Area",
-          "value": "Atlanta, GA & Surrounding Areas"
+          "title": "Orthopedics & Joint Care",
+          "description": "Fracture care, joint replacement, sports injuries, and rehabilitation-focused recovery with advanced imaging and skilled orthopedic surgeons.",
+          "iconKey": "orthopedics",
+          "href": "/contact"
         }
       ]
-    }
-  },
+    },
 
-  "footer": {
-    "siteFooter": {
-      "logo": {
-        "primary": "Atlanta Leak Detection Pros",
-        "secondary": "Leak Detection Experts",
-        "href": "/"
+    "healthcareAbout": {
+      "subHeading": "Why families trust us",
+      "heading": "Compassionate Care for Every Stage of Life",
+      "description": "At Dr. KNS Memorial Hospital in Lucknow, we combine experienced consultants, modern diagnostics, and a patient-first approach — so your family receives trusted multispecialty care close to home.",
+      "image": {
+        "src": "https://i.pinimg.com/736x/04/81/b4/0481b4085bd90e7b70c9d5440470a3ae.jpg",
+        "alt": "Doctor consulting with a patient family at Dr. KNS Memorial Hospital, Lucknow"
       },
-      "tagline": "Professional leak detection services for residential and commercial properties throughout Atlanta, GA.",
-      "social": [
+      "features": [
         {
-          "label": "Facebook",
-          "href": "https://facebook.com",
-          "bgClass": "bg-blue-600"
+          "title": "Experienced Consultants",
+          "description": "Senior doctors across key specialties guide diagnosis and treatment with clarity and compassion.",
+          "iconKey": "expert-doctors"
         },
         {
-          "label": "Instagram",
-          "href": "https://instagram.com",
-          "bgClass": "bg-pink-600"
+          "title": "Advanced Diagnostics",
+          "description": "Modern imaging and laboratory services help detect conditions early and plan the right care path.",
+          "iconKey": "diagnostics"
         },
         {
-          "label": "LinkedIn",
-          "href": "https://linkedin.com",
-          "bgClass": "bg-blue-700"
+          "title": "Patient-First Care",
+          "description": "From admission to recovery, our teams focus on comfort, communication, and coordinated treatment.",
+          "iconKey": "patient-care"
+        },
+        {
+          "title": "Multispecialty Hospital",
+          "description": "Emergency, cardiac, orthopedic, and more — comprehensive services under one roof in Lucknow.",
+          "iconKey": "multispecialty"
         }
-      ],
-      "servicesLinks": [
-        {
-          "label": "Water Leak Detection",
-          "href": "/water-leak-detection"
-        },
-        {
-          "label": "Slab Leak Detection",
-          "href": "/slab-leak-detection"
-        },
-        {
-          "label": "Gas Leak Detection",
-          "href": "/gas-leak-detection"
-        },
-        {
-          "label": "Pool Leak Detection",
-          "href": "/pool-leak-detection"
-        }
-      ],
-      "legalLinks": [
-        {
-          "label": "Privacy Policy",
-          "href": "/privacy-policy"
-        },
-        {
-          "label": "Terms & Conditions",
-          "href": "/terms-and-conditions"
-        }
-      ],
-      "contact": {
-        "phone": "(404) 555-0199",
-        "addressLines": [
-          "Atlanta, GA",
-          "Serving Metro Atlanta"
-        ],
-        "email": "info@atlantaleakdetectionpros.com"
+      ]
+    },
+
+    "hospitalCommitment": {
+      "subHeading": "Our commitment to you",
+      "heading": "Trusted Healthcare in Lucknow",
+      "description": "Dr. KNS Memorial Hospital is dedicated to safe, ethical, and accessible care — supporting patients and families with skilled teams, modern infrastructure, and round-the-clock emergency services.",
+      "backgroundImage": {
+        "src": "https://images.unsplash.com/photo-1538108149393-fbbd818cc3c5?auto=format&fit=crop&w=1920&q=80",
+        "alt": "Healthcare professionals at Dr. KNS Memorial Hospital"
       },
-      "disclosure": {
-        "heading": "Service Disclaimer",
-        "body": "This website is a locally operated leak detection service provider serving Atlanta, GA and surrounding areas. Service availability may vary by location."
+      "stats": [
+        {
+          "number": "15+",
+          "title": "Years of Service",
+          "description": "Serving Lucknow with consistent clinical excellence and community trust.",
+          "iconKey": "experience"
+        },
+        {
+          "number": "50K+",
+          "title": "Patients Treated",
+          "description": "Families cared for across outpatient, inpatient, and emergency services.",
+          "iconKey": "patients"
+        },
+        {
+          "number": "25+",
+          "title": "Specialist Doctors",
+          "description": "Consultants across major departments for coordinated multispecialty care.",
+          "iconKey": "specialists"
+        }
+      ]
+    },
+
+    "appointmentBooking": {
+      "heading": "Book Your Appointment Today",
+      "description": "Schedule a consultation at Dr. KNS Memorial Hospital, Lucknow. Share your details and our team will confirm your visit — or call us directly for urgent care.",
+      "backgroundImage": {
+        "src": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1920&q=80",
+        "alt": "Medical staff ready to assist patients at Dr. KNS Memorial Hospital"
+      },
+      "features": [
+        "Same-week consultations",
+        "24/7 emergency support",
+        "Multispecialty under one roof",
+        "Transparent guidance"
+      ],
+      "form": {
+        "title": "Request Appointment",
+        "subtitle": "We will contact you shortly",
+        "buttonText": "Book Appointment",
+        "phoneHref": "tel:+911234567890"
+      },
+      "formFields": {
+        "name": "Your Name",
+        "message": "Reason for visit",
+        "phone": "Phone Number",
+        "date": "Preferred Date"
       }
     }
   }

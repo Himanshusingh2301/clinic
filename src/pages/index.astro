@@ -2,57 +2,51 @@
 import Layout from "../layouts/Layout.astro";
 
 import Navbar from "../sections/Navbar.astro";
-import Hero from "../sections/Hero.astro";
-import IntroSplit from "../sections/IntroSplit.astro";
-import FeatureGrid from "../sections/FeatureGrid.astro";
-import AboutWithForm from "../sections/AboutWithForm.astro";
-import ServicesGridLinked from "../sections/ServicesGridLinked.astro";
-import ComparisonTable from "../sections/ComparisonTable.astro";
-import CtaBanner from "../sections/CtaBanner.astro";
-import BenefitsList from "../sections/BenefitsList.astro";
-import ProcessSteps from "../sections/ProcessSteps.astro";
-import FaqAccordion from "../sections/FaqAccordion.astro";
-import ContactCards from "../sections/ContactCards.astro";
-import SiteFooter from "../sections/SiteFooter.astro";
+import Sec006 from "../sections/Sec006.astro";
+import Sec007 from "../sections/Sec007.astro";
+import Sec008 from "../sections/Sec008.astro";
+import Sec009 from "../sections/Sec009.astro";
+import Sec010 from "../sections/Sec010.astro";
+import Sec011 from "../sections/Sec011.astro";
+import Sec012 from "../sections/Sec012.astro";
 
 import { homePageSchema } from "../content/schemas";
 import homeData from "../content/pages/home.json";
-import {
-  faqPageSchema,
-  localBusinessSchema,
-} from "../lib/structured-data";
+import { localBusinessSchema, webPageSchema } from "../lib/structured-data";
 import { siteConfig } from "../site.config";
 import { resolveSiteUrl } from "../lib/site-url";
 
-// Slots in home.json are optional overrides. Each section below always mounts;
-// missing or partial slot data falls back to that section's built-in defaults.
 const home = homePageSchema.parse(homeData);
-const { header, content, footer } = home;
+const { header, content } = home;
 
-const businessName = home.header.navbar?.logo?.primary ?? siteConfig.business.name;
-const footerContact = footer.siteFooter?.contact;
-const socialLinks =
-  footer.siteFooter?.social?.map((s) => s.href).filter((href) => !!href) ?? [];
+const businessName = header.navbar?.logo?.primary ?? siteConfig.business.name;
+const siteUrl = `${resolveSiteUrl()}/`;
+const businessId = `${siteUrl.replace(/\/$/, "")}/#business`;
 
 const jsonLd = [
   localBusinessSchema({
     name: businessName,
-    url: `${resolveSiteUrl()}/`,
+    url: siteUrl,
     description: home.meta.description,
-    telephone: footerContact?.phone,
-    email: footerContact?.email,
-    streetAddress: siteConfig.business.streetAddress || undefined,
-    postalCode: siteConfig.business.postalCode || undefined,
+    telephone: header.navbar?.cta?.href?.replace(/^tel:/, ""),
     addressLocality: siteConfig.business.addressLocality,
     addressRegion: siteConfig.business.addressRegion,
     addressCountry: siteConfig.business.addressCountry,
     areaServed: [...siteConfig.business.areaServed],
     priceRange: siteConfig.business.priceRange,
-    sameAs: socialLinks,
     openingHours: [...siteConfig.business.openingHours],
+    businessType: "MedicalClinic",
   }),
-  faqPageSchema(content.faqs?.items ?? []),
+  webPageSchema({
+    name: home.meta.title,
+    description: home.meta.description,
+    url: siteUrl,
+    primaryImage: content.medicalHero?.images?.[0]?.src ?? home.meta.ogImage,
+    publisherId: businessId,
+  }),
 ].filter((s): s is Record<string, unknown> => s !== null);
+
+const heroImage = content.medicalHero?.images?.[0]?.src;
 ---
 
 <Layout
@@ -62,23 +56,19 @@ const jsonLd = [
   noindex={home.meta.noindex}
   lang={home.meta.lang}
   jsonLd={jsonLd}
-  preloadImage={content.hero?.image?.src}
+  preloadImage={heroImage}
 >
   <Navbar {...(header.navbar ?? {})} />
 
   <main>
-    <Hero            {...(content.hero ?? {})} />
-    <IntroSplit      {...(content.intro ?? {})} />
-    <FeatureGrid     {...(content.whyChooseUs ?? {})} />
-    <AboutWithForm   {...(content.about ?? {})} />
-    <ServicesGridLinked {...(content.services ?? {})} />
-    <ComparisonTable {...(content.proVsDiy ?? {})} />
-    <CtaBanner       {...(content.midCta ?? {})} />
-    <BenefitsList    {...(content.benefits ?? {})} />
-    <ProcessSteps    {...(content.process ?? {})} />
-    <FaqAccordion    {...(content.faqs ?? {})} />
-    <ContactCards    {...(content.contacts ?? {})} />
+    {content.medicalHero && <Sec007 {...content.medicalHero} />}
+    {content.medicalSplitSimple && <Sec006 {...content.medicalSplitSimple} />}
+    {content.hospitalAbout && <Sec008 {...content.hospitalAbout} />}
+    {content.specializedDepartments && (
+      <Sec009 {...content.specializedDepartments} />
+    )}
+    {content.healthcareAbout && <Sec010 {...content.healthcareAbout} />}
+    {content.hospitalCommitment && <Sec011 {...content.hospitalCommitment} />}
+    {content.appointmentBooking && <Sec012 {...content.appointmentBooking} />}
   </main>
-
-  <SiteFooter {...(footer.siteFooter ?? {})} />
 </Layout>
